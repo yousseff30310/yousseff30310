@@ -5,7 +5,6 @@ Information systems student from Egypt. I'm learning programming and AI step by 
 ## What I'm working on
 - 🐍 Python and AI basics
 - 🌐 PHP fundamentals
-- 🎥 A YouTube channel about programming and AI tools
 
 ## Skills
 **Technical:** Python (learning), PHP (beginner), Git and GitHub
