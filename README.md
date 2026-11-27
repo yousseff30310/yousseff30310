@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Youssef Ashour 👋
 
-<!--
-**yousseff30310/yousseff30310** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information systems student from Egypt. I'm learning programming and AI step by step, and I like building small things that work.
 
-Here are some ideas to get you started:
+## What I'm working on
+- 🐍 Python and AI basics
+- 🌐 PHP fundamentals
+- 🎥 A YouTube channel about programming and AI tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+**Technical:** Python (learning), PHP (beginner), Git and GitHub
+**People:** Sales, customer service, active listening
+
+## Languages
+Arabic (native), English (B1)
+
+## Links
+- 🌍 Portfolio: https://youssef-space.lovable.app/
+
+Open to opportunities and to learning from other developers.
